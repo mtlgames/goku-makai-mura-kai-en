@@ -11,6 +11,15 @@ no game data you can play; you need your own dump of the Japanese game.
 **Found a bug?** [Report it](../../issues/new/choose): untranslated text, typos, overflow, crashes. Attaching a save or
 a screenshot helps most.
 
+## Screenshots
+
+<p>
+  <img src="docs/screenshots/01-story.png" alt="Story" width="49%">
+  <img src="docs/screenshots/02-stage-select.png" alt="Stage select" width="49%">
+  <img src="docs/screenshots/03-gameplay.png" alt="Gameplay" width="49%">
+  <img src="docs/screenshots/04-title.png" alt="Title" width="49%">
+</p>
+
 ## Translation status
 
 | Part | Status |
